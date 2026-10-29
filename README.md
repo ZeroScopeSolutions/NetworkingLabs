@@ -30,7 +30,7 @@ The goal is to provide a structured learning environment where users can practic
 |---|---|
 | Cisco Packet Tracer | Network simulation |
 | Wireshark | Network traffic analysis |
-| Git and GitHub | Version control and documentation |
+
 
 ## Lab Roadmap
 
