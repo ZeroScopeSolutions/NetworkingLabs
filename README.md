@@ -51,6 +51,7 @@ The goal is to provide a structured learning environment where users can practic
 | 13 | Network Security | Advanced |
 | 14 | Wireshark Traffic Analysis | Advanced |
 | 15 | Enterprise Network Design | Advanced |
+| 16 | CCNA Final Design Project | Advanced | 
 
 ## Lab Documentation
 
