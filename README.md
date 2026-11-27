@@ -30,7 +30,7 @@ Cisco's published certification page states that v1.1 testing ends February 2, 2
 | Lab | Topic | Status |
 |---|---|---|
 | [01 — Basic LAN Configuration](BasicNetworkConfiguration/Lab-01-Basic-LAN-Configuration.md) | Switched LAN and endpoint IPv4 | Available |
-| [02 — IPv4 Addressing and Subnetting](BasicNetworkConfiguration/Lab-02-IPv4-Addressing-and-Subnetting.md) | IPv4 subnetting and basic routing | Available |
+| [02 — IPv4 Addressing and Subnetting](BasicNetworkConfiguration/Lab-02-IPv4-Addressing-and-Subnetting.md) | IPv4 subnetting and basic routing | Available |\n| [03 — VLANs and Router-on-a-Stick](VLANs-and-Router-on-a-Stick/Lab-03-VLANs-and-Router-on-a-Stick.md) | VLANs, 802.1Q trunking, and inter-VLAN routing | Available |
 
 These labs are foundational and are mapped to relevant objectives in each version's lab roadmap. They do not constitute full coverage of any exam domain.
 
