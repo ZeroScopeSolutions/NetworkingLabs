@@ -1,93 +1,88 @@
 # ZeroScope Solutions | Networking Labs
 
 ![Networking](https://img.shields.io/badge/Networking-Labs-blue)
-![Cisco](https://img.shields.io/badge/Environment-Cisco%20Packet%20Tracer-green)
-![Difficulty](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-orange)
+![Cisco](https://img.shields.io/badge/Reference-CCNA%20200--301-green)
+![Versions](https://img.shields.io/badge/Blueprints-v1.1%20%7C%20v2.0-blueviolet)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
 
-Welcome to **ZeroScope Solutions Networking Labs**. This repository contains structured, hands-on networking exercises designed for Cisco Packet Tracer and other authorized learning environments.
+Welcome to **ZeroScope Solutions Networking Labs**: a hands-on networking portfolio aligned to two separately maintained Cisco CCNA exam blueprints.
 
-The labs progress from basic LAN configuration to switching, routing, network services, security, troubleshooting, and network design.
+## Choose your exam version
 
-## Learning objectives
+| Track | Blueprint | Domain structure | Lab roadmap |
+|---|---|---|---|
+| **[CCNA v1.1](CCNA-v1.1/README.md)** | 200-301 v1.1 | Six domains | [v1.1 labs](CCNA-v1.1/Labs/README.md) |
+| **[CCNA v2.0](CCNA-v2.0/README.md)** | 200-301 v2.0 | Five domains | [v2.0 labs](CCNA-v2.0/Labs/README.md) |
 
-- Understand Ethernet, IPv4, subnetting, and common network protocols.
-- Configure Cisco IOS routers and switches.
-- Build VLANs, trunks, inter-VLAN routing, and EtherChannel links.
-- Configure static and dynamic routing.
-- Implement DHCP, NAT/PAT, ACLs, and baseline device hardening.
-- Analyze traffic and troubleshoot connectivity.
-- Design and document small-business and enterprise networks.
+**Do not mix objective numbering between versions.** Each track has its own objective map, domain weighting, and lab sequence. Shared foundation labs are linked from both tracks and are explicitly identified as shared.
 
-## Getting started
+## Official Cisco references
 
-1. Install [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer).
-2. Clone or download this repository.
-3. Open a lab's Markdown guide and review its topology and addressing plan.
-4. Re-create the topology in Packet Tracer (unless the lab specifies another environment).
-5. Apply the configuration, verify the expected results, and complete the challenge questions.
-6. Save your Packet Tracer project locally alongside your notes.
+- [Cisco CCNA exam topics landing page](https://learningnetwork.cisco.com/s/ccna-exam-topics)
+- [200-301 CCNA v1.1 official blueprint (PDF)](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf)
+- [200-301 CCNA v2.0 official blueprint (PDF)](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf)
+- [Cisco CCNA certification page and exam transition details](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html)
 
-## Lab roadmap
+Cisco's published certification page states that v1.1 testing ends February 2, 2027, and v2.0 testing begins February 3, 2027. Always verify dates and objectives on Cisco's site before scheduling or studying for a specific exam version.
 
-| Lab | Topic | Level | Status |
-|---:|---|---|---|
-| 01 | [Basic LAN Configuration](BasicNetworkConfiguration/Lab-01-Basic-LAN-Configuration.md) | Beginner | Available |
-| 02 | [IPv4 Addressing and Subnetting](BasicNetworkConfiguration/Lab-02-IPv4-Addressing-and-Subnetting.md) | Beginner | Available |
-| 03 | VLAN Configuration | Beginner | Planned |
-| 04 | VLAN Trunking (802.1Q) | Intermediate | Planned |
-| 05 | Inter-VLAN Routing | Intermediate | Planned |
-| 06 | DHCP Configuration | Intermediate | Planned |
-| 07 | Static Routing | Intermediate | Planned |
-| 08 | OSPF Routing | Intermediate | Planned |
-| 09 | EtherChannel (LACP) | Intermediate | Planned |
-| 10 | Spanning Tree Protocol | Advanced | Planned |
-| 11 | Access Control Lists | Advanced | Planned |
-| 12 | NAT and PAT | Advanced | Planned |
-| 13 | Network Device Hardening | Advanced | Planned |
-| 14 | Wireshark Traffic Analysis | Advanced | Planned |
-| 15 | Small Enterprise Network Design | Advanced | Planned |
-| 16 | CCNA-Style Capstone | Advanced | Planned |
+## Shared foundation labs
 
-## Repository layout
+| Lab | Topic | Status |
+|---|---|---|
+| [01 — Basic LAN Configuration](BasicNetworkConfiguration/Lab-01-Basic-LAN-Configuration.md) | Switched LAN and endpoint IPv4 | Available |
+| [02 — IPv4 Addressing and Subnetting](BasicNetworkConfiguration/Lab-02-IPv4-Addressing-and-Subnetting.md) | IPv4 subnetting and basic routing | Available |
+
+These labs are foundational and are mapped to relevant objectives in each version's lab roadmap. They do not constitute full coverage of any exam domain.
+
+## Repository structure
 
 ```text
 ZeroScopeSolutionsNetworkingLabs/
+├── CCNA-v1.1/
+│   ├── Objectives.md
+│   ├── README.md
+│   └── Labs/
+│       └── README.md
+├── CCNA-v2.0/
+│   ├── Objectives.md
+│   ├── README.md
+│   └── Labs/
+│       └── README.md
 ├── BasicNetworkConfiguration/
 │   ├── Basic.md
 │   ├── Lab-01-Basic-LAN-Configuration.md
 │   └── Lab-02-IPv4-Addressing-and-Subnetting.md
 ├── Resources/
-│   └── Resources.md
 ├── Topologies/
-│   └── Topologies.md
 └── README.md
 ```
 
 ## Lab documentation standard
 
-Each completed lab aims to include:
+Every completed lab should include:
 
-- Scenario, objectives, and prerequisites
-- Logical topology and device/port connections
-- IPv4 addressing plan
-- Step-by-step build and configuration instructions
-- Verification commands and expected outcomes
-- Troubleshooting guidance and challenge questions
-- A completion checklist
+1. Cisco exam version and objective IDs.
+2. Scenario, objectives, prerequisites, and equipment.
+3. Logical topology and device/interface map.
+4. Addressing plan and configuration requirements.
+5. Step-by-step build or troubleshooting tasks.
+6. Verification commands, sample outputs, and expected results.
+7. Troubleshooting notes and challenge questions.
+8. Completion checklist and simulator limitations.
 
-## Recommended tools
+## Tools
 
-| Tool | Use |
+| Tool | Purpose |
 |---|---|
-| Cisco Packet Tracer | Build and simulate network topologies |
-| Wireshark | Capture and inspect network traffic |
-| Cisco IOS CLI | Configure and verify routers and switches |
-| Subnet calculator | Check subnetting work (verify calculations yourself) |
+| Cisco Packet Tracer | Network simulation and configuration practice |
+| Wireshark | Packet capture and protocol analysis |
+| Cisco IOS/IOS XE CLI | Device configuration and verification |
+| Linux and Windows clients | Endpoint configuration and troubleshooting |
+| Python, JSON, REST tools | Automation and API exercises |
 
-## Scope and safety
+## Safety and scope
 
-Use these exercises only in Packet Tracer, your own lab, or a network you are explicitly authorized to administer. Example credentials and IP addresses are for isolated practice only. Do not reuse lab passwords on production equipment.
+Use the labs only in Packet Tracer, your own lab, or a network you are explicitly authorized to administer. Use fictional addressing and practice credentials in examples. Treat configuration changes and AI-generated suggestions as untrusted until reviewed and validated.
 
 ---
 
