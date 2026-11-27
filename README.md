@@ -5,96 +5,93 @@
 ![Difficulty](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-orange)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
 
-Welcome to ZeroScope Solutions Networking Labs.
+Welcome to **ZeroScope Solutions Networking Labs**. This repository contains structured, hands-on networking exercises designed for Cisco Packet Tracer and other authorized learning environments.
 
-This repository is dedicated to developing practical networking skills through hands-on labs, real-world scenarios, and Cisco networking configurations.
+The labs progress from basic LAN configuration to switching, routing, network services, security, troubleshooting, and network design.
 
-The goal is to provide a structured learning environment where users can practice configuring, managing, troubleshooting, and securing network infrastructure.
+## Learning objectives
 
-## Learning Objectives
-
-- Understand networking fundamentals and communication protocols.
-- Configure routers and switches using Cisco IOS.
-- Practice IPv4 addressing and subnetting.
-- Implement VLANs and trunking.
+- Understand Ethernet, IPv4, subnetting, and common network protocols.
+- Configure Cisco IOS routers and switches.
+- Build VLANs, trunks, inter-VLAN routing, and EtherChannel links.
 - Configure static and dynamic routing.
-- Implement OSPF, RIP, and EIGRP.
-- Configure DHCP, DNS, NAT, and PAT.
-- Implement network security controls and access control lists.
-- Analyze network traffic and troubleshoot connectivity.
-- Design small-business and enterprise network infrastructures.
+- Implement DHCP, NAT/PAT, ACLs, and baseline device hardening.
+- Analyze traffic and troubleshoot connectivity.
+- Design and document small-business and enterprise networks.
 
-## Required Software
+## Getting started
 
-| Software | Purpose |
-|---|---|
-| Cisco Packet Tracer | Network simulation |
-| Wireshark | Network traffic analysis |
-
-
-## Lab Roadmap
-
-| Lab | Topic | Difficulty |
-|---|---|---|
-| 01 | Basic Network Configuration | Beginner |
-| 02 | IP Addressing and Subnetting | Beginner |
-| 03 | VLAN Configuration | Beginner |
-| 04 | VLAN Trunking | Intermediate |
-| 05 | Inter-VLAN Routing | Intermediate |
-| 06 | DHCP Configuration | Intermediate |
-| 07 | Static Routing | Intermediate |
-| 08 | OSPF Routing | Intermediate |
-| 09 | EtherChannel | Intermediate |
-| 10 | Spanning Tree Protocol | Advanced |
-| 11 | Access Control Lists | Advanced |
-| 12 | NAT and PAT | Advanced |
-| 13 | Network Security | Advanced |
-| 14 | Wireshark Traffic Analysis | Advanced |
-| 15 | Enterprise Network Design | Advanced |
-| 16 | CCNA Final Design Project | Advanced | 
-
-## Lab Documentation
-
-Each lab includes:
-
-- Lab objectives
-- Network topology
-- Required devices
-- IP addressing tables
-- Step-by-step configuration instructions
-- Cisco IOS commands
-- Connectivity verification
-- Troubleshooting procedures
-- Expected results
-
-## Getting Started
-
-1. Install Cisco Packet Tracer.
+1. Install [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer).
 2. Clone or download this repository.
-3. Open the lab folder you want to complete.
-4. Follow the instructions in the README.md file.
-5. Build the topology in Cisco Packet Tracer.
-6. Complete the configurations and verify connectivity.
+3. Open a lab's Markdown guide and review its topology and addressing plan.
+4. Re-create the topology in Packet Tracer (unless the lab specifies another environment).
+5. Apply the configuration, verify the expected results, and complete the challenge questions.
+6. Save your Packet Tracer project locally alongside your notes.
 
-## Repository Structure
+## Lab roadmap
+
+| Lab | Topic | Level | Status |
+|---:|---|---|---|
+| 01 | [Basic LAN Configuration](BasicNetworkConfiguration/Lab-01-Basic-LAN-Configuration.md) | Beginner | Available |
+| 02 | [IPv4 Addressing and Subnetting](BasicNetworkConfiguration/Lab-02-IPv4-Addressing-and-Subnetting.md) | Beginner | Available |
+| 03 | VLAN Configuration | Beginner | Planned |
+| 04 | VLAN Trunking (802.1Q) | Intermediate | Planned |
+| 05 | Inter-VLAN Routing | Intermediate | Planned |
+| 06 | DHCP Configuration | Intermediate | Planned |
+| 07 | Static Routing | Intermediate | Planned |
+| 08 | OSPF Routing | Intermediate | Planned |
+| 09 | EtherChannel (LACP) | Intermediate | Planned |
+| 10 | Spanning Tree Protocol | Advanced | Planned |
+| 11 | Access Control Lists | Advanced | Planned |
+| 12 | NAT and PAT | Advanced | Planned |
+| 13 | Network Device Hardening | Advanced | Planned |
+| 14 | Wireshark Traffic Analysis | Advanced | Planned |
+| 15 | Small Enterprise Network Design | Advanced | Planned |
+| 16 | CCNA-Style Capstone | Advanced | Planned |
+
+## Repository layout
 
 ```text
-ZeroScope-Networking-Labs/
-├── Labs/
-├── Topologies/
+ZeroScopeSolutionsNetworkingLabs/
+├── BasicNetworkConfiguration/
+│   ├── Basic.md
+│   ├── Lab-01-Basic-LAN-Configuration.md
+│   └── Lab-02-IPv4-Addressing-and-Subnetting.md
 ├── Resources/
-├── README.md
-└── LICENSE
+│   └── Resources.md
+├── Topologies/
+│   └── Topologies.md
+└── README.md
 ```
 
-## Disclaimer
+## Lab documentation standard
 
-These labs are intended for educational purposes and authorized networking environments. All network configurations should be performed within approved simulation or testing environments.
+Each completed lab aims to include:
+
+- Scenario, objectives, and prerequisites
+- Logical topology and device/port connections
+- IPv4 addressing plan
+- Step-by-step build and configuration instructions
+- Verification commands and expected outcomes
+- Troubleshooting guidance and challenge questions
+- A completion checklist
+
+## Recommended tools
+
+| Tool | Use |
+|---|---|
+| Cisco Packet Tracer | Build and simulate network topologies |
+| Wireshark | Capture and inspect network traffic |
+| Cisco IOS CLI | Configure and verify routers and switches |
+| Subnet calculator | Check subnetting work (verify calculations yourself) |
+
+## Scope and safety
+
+Use these exercises only in Packet Tracer, your own lab, or a network you are explicitly authorized to administer. Example credentials and IP addresses are for isolated practice only. Do not reuse lab passwords on production equipment.
 
 ---
 
-ZeroScope Solutions
-
-Stay Curious. Stay Sharp. Stay Secure.
+**ZeroScope Solutions**  
+*Stay Curious. Stay Sharp. Stay Secure.*
 
 Website: https://zeroscopesolutions.com
