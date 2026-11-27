@@ -10,14 +10,12 @@ These existing guides are useful preparation for both exam versions. They are sh
 |---|---|---|---|
 | [01 — Basic LAN Configuration](../../BasicNetworkConfiguration/Lab-01-Basic-LAN-Configuration.md) | Switched LAN, endpoint IPv4, basic switch setup | 1.1, 1.6, 1.13 | Available |
 | [02 — IPv4 Addressing and Subnetting](../../BasicNetworkConfiguration/Lab-02-IPv4-Addressing-and-Subnetting.md) | IPv4 subnetting and routed LANs | 1.6, 1.7, 3.2, 3.3 | Available |
+| [03 — VLANs and Router-on-a-Stick](../../VLANs-and-Router-on-a-Stick/Lab-03-VLANs-and-Router-on-a-Stick.md) | VLANs, 802.1Q trunking, and inter-VLAN routing | 2.1, 2.2, 3.3 | Available |
 
 ## Planned v1.1 lab sequence
 
 | Lab | Topic | Objective tags | Status |
 |---:|---|---|---|
-| 03 | VLANs and access ports (data/voice) | 2.1 | Planned |
-| 04 | 802.1Q trunks and native VLAN | 2.2 | Planned |
-| 05 | Inter-VLAN routing | 2.1 | Planned |
 | 06 | CDP and LLDP discovery | 2.3 | Planned |
 | 07 | EtherChannel with LACP | 2.4 | Planned |
 | 08 | Rapid PVST+ and STP protections | 2.5 | Planned |
