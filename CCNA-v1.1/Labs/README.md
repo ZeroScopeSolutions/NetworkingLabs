@@ -20,18 +20,18 @@ These existing guides are useful preparation for both exam versions. They are sh
 | 07 | EtherChannel with LACP | 2.4 | Planned |
 | 08 | Rapid PVST+ and STP protections | 2.5 | Planned |
 | 09 | IPv4/IPv6 static and default routes | 3.3 | Planned |
-| 10 | Routing-table interpretation and path selection | 3.1–3.2 | Planned |
-| 11 | Single-area OSPFv2 | 3.4 | Planned |
-| 12 | DHCP client, server, and relay | 4.3, 4.6 | Planned |
-| 13 | NAT/PAT | 4.1 | Planned |
-| 14 | NTP, DNS, SNMP, and syslog | 4.2–4.5 | Planned |
-| 15 | SSH, local access, and device hardening | 2.8, 4.8, 5.3–5.4 | Planned |
-| 16 | ACLs and Layer 2 security | 5.6–5.7 | Planned |
-| 17 | Wireless LAN and WPA2 PSK | 2.6–2.9, 5.9–5.10 | Planned |
-| 18 | QoS and file transfer services | 4.7, 4.9 | Planned |
-| 19 | IPv6 and client IP troubleshooting | 1.8–1.10 | Planned |
-| 20 | REST APIs, JSON, and network automation | 6.1–6.7 | Planned |
-| 21 | CCNA v1.1 integrated capstone | Cross-domain | Planned |
+| 4 | Routing-table interpretation and path selection | 3.1–3.2 | Planned |
+| 5 | Single-area OSPFv2 | 3.4 | Planned |
+| 10 | DHCP client, server, and relay | 4.3, 4.6 | Planned |
+| 11 | NAT/PAT | 4.1 | Planned |
+| 12 | NTP, DNS, SNMP, and syslog | 4.2–4.5 | Planned |
+| 13 | SSH, local access, and device hardening | 2.8, 4.8, 5.3–5.4 | Planned |
+| 14 | ACLs and Layer 2 security | 5.6–5.7 | Planned |
+| 15 | Wireless LAN and WPA2 PSK | 2.6–2.9, 5.9–5.10 | Planned |
+| 16 | QoS and file transfer services | 4.7, 4.9 | Planned |
+| 17 | IPv6 and client IP troubleshooting | 1.8–1.10 | Planned |
+| 18 | REST APIs, JSON, and network automation | 6.1–6.7 | Planned |
+| 19 | CCNA v1.1 integrated capstone | Cross-domain | Planned |
 
 ## Important
 
