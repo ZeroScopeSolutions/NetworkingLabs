@@ -25,7 +25,7 @@ Welcome to **ZeroScope Solutions Networking Labs**: a hands-on networking portfo
 
 Cisco's published certification page states that v1.1 testing ends February 2, 2027, and v2.0 testing begins February 3, 2027. Always verify dates and objectives on Cisco's site before scheduling or studying for a specific exam version.
 
-## Shared foundation labs
+## Labs\n\nBrowse the central [Labs section](Labs/README.md) for the hands-on exercises, recommended order, and links to each lab guide.\n\n### Available labs
 
 | Lab | Topic | Status |
 |---|---|---|
