@@ -1,14 +1,20 @@
-# Labs
+# Lab: IPv6 Addressing and Neighbor Discovery
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Configure IPv6 addresses in a simulated LAN, inspect neighbor discovery, and verify IPv6 routing.
 
-Each lab should include:
+## Tasks
+1. Build two IPv6-capable hosts connected to a switch and router.
+2. Use a documentation prefix such as 2001:db8:10::/64 for the lab LAN.
+3. Configure router and host addresses, or enable SLAAC if supported.
+4. Verify link-local and global addresses.
+5. Ping between hosts and inspect the IPv6 neighbor table.
+6. Inspect router advertisements and Neighbor Solicitation/Advertisement messages where the simulator supports them.
+7. Add a second routed subnet and verify IPv6 routing.
+8. Confirm ICMPv6 required for normal operation is not indiscriminately blocked.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Verification
+Use `ip -6 addr`, `ip -6 route`, `ping -6`, and platform-specific IPv6 neighbor commands.
 
-Only practice in environments you own or have permission to use.
+## Deliverables
+Address plan, topology, neighbor table, route table, and explanation of SLAAC and Neighbor Discovery.

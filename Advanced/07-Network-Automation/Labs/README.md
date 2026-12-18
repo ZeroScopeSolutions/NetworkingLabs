@@ -1,14 +1,30 @@
-# Labs
+# Lab: Read-Only Network Inventory Automation
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Create a small local Python script that validates a sample inventory and summarizes device names, management addresses, and roles. This lab does not scan external networks or change device configurations.
 
-Each lab should include:
+## Requirements
+Python 3 and a local text editor.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Sample data
+Create a local JSON file with fictional devices using documentation/example addresses, for example:
+```json
+[
+  {"name": "SW1", "address": "192.0.2.10", "role": "switch"},
+  {"name": "R1", "address": "192.0.2.1", "role": "router"}
+]
+```
 
-Only practice in environments you own or have permission to use.
+## Tasks
+1. Load the JSON file with Python's `json` module.
+2. Validate each address using `ipaddress.ip_address()`.
+3. Check required fields and reject duplicate names.
+4. Print a sorted inventory summary.
+5. Add unit tests for valid records, missing fields, invalid addresses, and duplicate names.
+6. Store the script and sample data in Git; keep credentials out of the project.
+
+## Verification
+Run the script and unit tests locally. Invalid sample records should produce clear validation errors.
+
+## Deliverables
+Python source, fictional sample inventory, tests, and README describing input format and validation behavior.

@@ -1,14 +1,23 @@
-# Labs
+# Lab: Design a Small Enterprise Campus
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Produce a requirements-driven design for a campus network with user, server, guest, and management segments.
 
-Each lab should include:
+## Scenario
+Design a simulated campus with one core/distribution block and two access switches. Include redundant uplinks and a documented routing boundary.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Tasks
+1. Write assumptions and requirements for users, applications, availability, and growth.
+2. Draw a logical and physical topology.
+3. Create an IPv4 and optional IPv6 addressing plan.
+4. Define VLANs and security zones.
+5. Select a routing and redundancy approach.
+6. Create a traffic matrix for inter-zone access.
+7. Document monitoring, logging, configuration backup, and change management.
+8. Write implementation phases, acceptance tests, and rollback steps.
 
-Only practice in environments you own or have permission to use.
+## Verification
+Every subnet and VLAN is unique, all required traffic flows are documented, and redundancy/failure domains are clearly identified.
+
+## Deliverables
+Design brief, topology, address plan, VLAN/zone matrix, traffic matrix, and operational checklist.
