@@ -21,14 +21,6 @@ Use descriptive names such as:
 
 Numbering is optional; keep names clear and unique.
 
-## Project index
-
-Add each uploaded project here with a short description:
-
-| File | Description | Requirements |
-|---|---|---|
-| *No projects uploaded yet* | Add a description when a project is added. | — |
-
 ## Project notes
 
 For each project, document:
