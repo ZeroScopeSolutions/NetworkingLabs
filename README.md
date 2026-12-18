@@ -1,16 +1,10 @@
 # Networking Labs
 
-A hands-on networking learning path covering foundational concepts, Cisco device configuration, troubleshooting, and secure network administration.
+A hands-on networking learning resource covering Cisco device configuration, troubleshooting, and secure network administration.
 
-## Learning Paths
+## Learning Path
 
-Follow the levels in order. Each level builds on the previous one.
-
-| Level | Focus |
-|---|---|
-| [Beginner](Beginner/README.md) | Networking fundamentals and first remote connections |
-| [Intermediate](Intermediate/README.md) | Cisco IOS Telnet and SSH configuration and verification |
-| [Advanced](Advanced/README.md) | SSH hardening, management-plane protection, and secure administration |
+- [Intermediate: Cisco IOS Telnet and SSH](Intermediate/README.md) — configure and verify remote management, understand Telnet's security limitations, and use SSH for secure administration.
 
 ## Reference Documentation
 

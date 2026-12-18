@@ -1,22 +1,26 @@
 # Intermediate Networking
 
-Build on the beginner material by configuring and verifying remote management on Cisco IOS-style devices.
+This section covers Cisco IOS remote management using Telnet and SSH. It includes the concepts, configuration steps, verification commands, and security practices needed to manage network devices remotely.
 
 ## Learning objectives
 
+- Understand how remote access works and what VTY lines do.
+- Compare Telnet and SSH and explain why SSH is preferred.
 - Configure local user authentication.
-- Understand the purpose of the hostname and domain name for SSH setup.
-- Generate RSA keys and enable SSH version 2.
+- Configure SSH version 2 and RSA keys.
 - Configure VTY lines to accept SSH.
-- Understand Telnet configuration in an isolated lab and why it should not be used in production.
-- Verify remote-access settings.
+- Recognize Telnet's plaintext security risk and use it only in an isolated lab.
+- Verify remote-access settings and troubleshoot common connection issues.
+- Apply basic management-plane security practices.
 
 ## Lessons
 
 1. [Cisco IOS Telnet and SSH Configuration](01-Cisco-IOS-Telnet-SSH-Configuration.md)
 
-## Prerequisites
+## Reference
 
-Complete the [Beginner Networking](../Beginner/README.md) lessons first.
+See the [Cisco Remote Management: Telnet and SSH](../docs/Cisco-IOS-Remote-Access-Telnet-SSH.md) guide for the full protocol comparison, configuration examples, command explanations, and best practices.
 
-Continue to [Advanced Networking](../Advanced/README.md) when you can configure and verify SSH access.
+## Lab safety
+
+Use only equipment and networks you own or are authorized to administer. Do not expose Telnet or device management services to the public internet. Prefer SSH for all real device administration.
