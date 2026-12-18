@@ -1,24 +1,22 @@
-# Packet Tracer Lab Files
+# Packet Tracer Custom Labs
 
-This folder is reserved for Cisco Packet Tracer lab files used throughout the Networking Labs learning paths.
+This folder contains custom Cisco Packet Tracer labs designed to help you practice and strengthen your networking skills through hands-on activities.
 
-## Supported files
+Each lab may include different network topologies, IP addressing schemes, device configurations, and specific tasks or challenges to complete. You may be asked to configure routers and switches, assign IP addresses, create VLANs, configure routing, troubleshoot connectivity, and verify that the network is working as expected.
 
-- `.pkt` — Packet Tracer network simulation files.
-- `.pka` — Packet Tracer activity files.
+## What to Expect
 
-## Organization
+- **Custom Network Topologies:** Work with different network layouts and connected devices.
+- **IP Addressing:** Practice with different IP addresses, subnet masks, and network ranges.
+- **Configuration Tasks:** Configure routers, switches, interfaces, and networking services.
+- **Troubleshooting Challenges:** Identify and resolve network connectivity and configuration issues.
+- **Hands-On Practice:** Complete the objectives in each lab using Cisco Packet Tracer.
 
-Add future lab files directly to this folder. Use clear, numbered filenames when possible so labs are easy to follow.
+## Lab Files
 
-Examples:
+Lab files will be added to this folder as they become available.
 
-```text
-Packet-Tracer-Files/
-├── README.md
-├── 01-Basic-Network-Topology.pkt
-├── 02-Router-Interface-Configuration.pkt
-└── 03-Basic-Switching.pkt
-```
+- `.pkt` — Cisco Packet Tracer simulation files.
+- `.pka` — Cisco Packet Tracer activity files.
 
-Include a short description of each lab in the relevant lesson or the repository README. Only upload files that you created or are permitted to share.
+Open each lab in Cisco Packet Tracer and follow the tasks and objectives provided with it. Some labs may include instructions, while others may challenge you to complete the configuration independently.
