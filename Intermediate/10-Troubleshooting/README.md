@@ -23,7 +23,25 @@ Check:
 - Application/service availability.
 - Firewall, ACL, and proxy policy.
 
-## 3. Useful commands
+## 3. Cisco switch and router show commands
+Use the [Cisco IOS troubleshooting command reference](../../docs/Cisco-IOS-Troubleshooting-Commands.md) for the expanded command library and explanations. Start with these common checks:
+
+    show interfaces status
+    show interfaces counters errors
+    show ip interface brief
+    show vlan brief
+    show interfaces trunk
+    show mac address-table
+    show spanning-tree
+    show etherchannel summary
+    show ip route
+    show arp
+    show access-lists
+    show logging
+
+For example, the shorthand `sh ip int brief` means `show ip interface brief`. Use full commands while learning.
+
+## 4. Host-side commands
 Windows:
 ```powershell
 ipconfig /all
@@ -58,17 +76,17 @@ show access-lists
 show logging
 ```
 
-## 4. Interpret test results carefully
+## 5. Interpret test results carefully
 - Ping failure does not always prove a host is down; ICMP may be filtered.
 - Successful ping does not prove an application is healthy.
 - Traceroute may show incomplete hops when intermediate devices do not respond.
 - DNS cache and ARP cache can affect observations.
 - Compare results from more than one point when possible.
 
-## 5. Packet capture
+## 6. Packet capture
 A packet capture can reveal DNS failures, retransmissions, TCP handshakes, resets, and unexpected traffic. Capture only on networks and devices you own or are authorized to administer. Minimize captured data and protect files that may contain sensitive information.
 
-## 6. Incident notes template
+## 7. Incident notes template
 Record date/time, affected users/systems, symptoms, scope, recent changes, tests performed, evidence, root cause, corrective action, verification, and prevention steps. Avoid including passwords, tokens, or personal data.
 
 ## Knowledge check
