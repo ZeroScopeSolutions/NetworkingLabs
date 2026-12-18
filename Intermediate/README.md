@@ -1,26 +1,29 @@
 # Intermediate Networking
 
-This section covers Cisco IOS remote management using Telnet and SSH. It includes the concepts, configuration steps, verification commands, and security practices needed to manage network devices remotely.
+This learning path builds on the Beginner lessons and introduces more hands-on Cisco IOS configuration, routing, switching, and secure device administration.
 
 ## Learning objectives
 
-- Understand how remote access works and what VTY lines do.
-- Compare Telnet and SSH and explain why SSH is preferred.
-- Configure local user authentication.
-- Configure SSH version 2 and RSA keys.
-- Configure VTY lines to accept SSH.
-- Recognize Telnet's plaintext security risk and use it only in an isolated lab.
-- Verify remote-access settings and troubleshoot common connection issues.
-- Apply basic management-plane security practices.
+- Configure IPv4 addresses on routed interfaces.
+- Understand the difference between Layer 2 switchports and Layer 3 routed ports.
+- Configure and verify static routes.
+- Configure secure remote management with SSH.
+- Verify configurations and troubleshoot connectivity.
 
 ## Lessons
 
-1. [Cisco IOS Telnet and SSH Configuration](01-Cisco-IOS-Telnet-SSH-Configuration.md)
+1. [Configure a Layer 3 Switch Routed Port](02-Layer-3-Switch-Routed-Port.md) — convert a supported switchport into a routed interface and assign an IP address.
+2. [Configure Static Routes](03-Static-Routing.md) — connect separate networks using manually configured routes.
+3. [Cisco IOS Telnet and SSH Configuration](01-Cisco-IOS-Telnet-SSH-Configuration.md) — configure local authentication and secure remote access.
 
 ## Reference
 
-See the [Cisco Remote Management: Telnet and SSH](../docs/Cisco-IOS-Remote-Access-Telnet-SSH.md) guide for the full protocol comparison, configuration examples, command explanations, and best practices.
+- [Cisco Remote Management: Telnet and SSH](../docs/Cisco-IOS-Remote-Access-Telnet-SSH.md)
+- [Cisco IOS Troubleshooting Commands](../Cisco-IOS-Troubleshooting-Commands.md)
+- [Layer 2 and Layer 3 Switch Hardware Guide](../Layer-2-and-Layer-3-Switch-Hardware-Guide.md)
 
 ## Lab safety
 
-Use only equipment and networks you own or are authorized to administer. Do not expose Telnet or device management services to the public internet. Prefer SSH for all real device administration.
+Use only equipment and networks you own or are authorized to administer. Prefer SSH for real device administration. Telnet examples are included only to demonstrate why plaintext remote access is insecure.
+
+Interface names, available features, and command syntax vary by hardware and IOS/IOS XE release.
