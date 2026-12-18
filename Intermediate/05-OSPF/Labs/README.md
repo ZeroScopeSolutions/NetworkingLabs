@@ -1,14 +1,19 @@
-# Labs
+# Lab: Single-Area OSPF
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Form OSPF adjacencies and exchange routes between two or three routers in Area 0.
 
-Each lab should include:
+## Tasks
+1. Build a small routed topology with a LAN behind each router.
+2. Assign unique router IDs and interface addresses.
+3. Enable OSPF process 1 and advertise only the intended lab networks into Area 0.
+4. Verify neighbor state and learned routes.
+5. Test end-to-end reachability.
+6. Change one lab parameter at a time (for example, area ID on one link) and observe adjacency behavior.
+7. Restore the correct setting and confirm recovery.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Verification
+Use `show ip ospf neighbor`, `show ip route ospf`, and `show ip protocols`.
 
-Only practice in environments you own or have permission to use.
+## Deliverables
+Topology, addressing plan, sanitized configurations, neighbor output, route table, and troubleshooting notes.

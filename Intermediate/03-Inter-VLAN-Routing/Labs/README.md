@@ -1,14 +1,22 @@
-# Labs
+# Lab: Inter-VLAN Routing
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Allow selected traffic between two VLANs using router-on-a-stick or a Layer 3 switch.
 
-Each lab should include:
+## Address plan
+VLAN 10: 192.168.10.0/24, gateway 192.168.10.1. VLAN 20: 192.168.20.0/24, gateway 192.168.20.1.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Tasks
+1. Create VLANs 10 and 20 and assign endpoint access ports.
+2. Configure the trunk to the router or configure a Layer 3 switch.
+3. Configure gateway subinterfaces or SVIs.
+4. Set host IP addresses and default gateways.
+5. Verify the Layer 3 interfaces and routing table.
+6. Test connectivity between VLANs.
+7. Add a narrowly scoped lab ACL and verify the intended permitted and denied traffic.
 
-Only practice in environments you own or have permission to use.
+## Verification
+Use `show vlan brief`, `show interfaces trunk`, `show ip interface brief`, and `show ip route`.
+
+## Deliverables
+Topology, address plan, sanitized configs, verification output, and a traffic-flow explanation.

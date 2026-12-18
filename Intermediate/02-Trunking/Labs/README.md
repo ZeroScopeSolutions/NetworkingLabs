@@ -1,14 +1,22 @@
-# Labs
+# Lab: Configure an 802.1Q Trunk
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Carry multiple VLANs between two switches using an 802.1Q trunk.
 
-Each lab should include:
+## Requirements
+Two managed switches and two or more hosts in Packet Tracer or an isolated lab.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Tasks
+1. Create VLANs 10 and 20 on both switches.
+2. Assign one endpoint port on each switch to VLAN 10 and another to VLAN 20.
+3. Connect the switches and configure the inter-switch link as a trunk.
+4. Explicitly allow VLANs 10 and 20.
+5. Configure a consistent native VLAN on both ends if the platform requires it.
+6. Verify trunk status and VLAN propagation.
+7. Test same-VLAN connectivity across the trunk.
 
-Only practice in environments you own or have permission to use.
+## Verification
+Use `show interfaces trunk`, `show vlan brief`, and `show interfaces <interface> switchport`.
+
+## Deliverables
+Topology, sanitized configs, trunk output, and successful/failed connectivity observations.
