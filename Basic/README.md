@@ -1,26 +1,22 @@
 # Basic Networking
 
-Start here to learn how networks work and build your first LAN.
+Start here to learn how networks work and build your first LAN. Complete the topics in order and perform the lab in each folder.
 
-## Suggested topic folders
+## Learning path
+| Order | Topic | Lesson | Lab |
+|---:|---|---|---|
+| 01 | Networking Fundamentals | [Open](01-Networking-Fundamentals/README.md) | [Lab](01-Networking-Fundamentals/Labs/README.md) |
+| 02 | OSI and TCP/IP | [Open](02-OSI-and-TCP-IP/README.md) | [Lab](02-OSI-and-TCP-IP/Labs/README.md) |
+| 03 | Network Devices | [Open](03-Network-Devices/README.md) | [Lab](03-Network-Devices/Labs/README.md) |
+| 04 | Ethernet Basics | [Open](04-Ethernet-Basics/README.md) | [Lab](04-Ethernet-Basics/Labs/README.md) |
+| 05 | IPv4 Addressing | [Open](05-IPv4-Addressing/README.md) | [Lab](05-IPv4-Addressing/Labs/README.md) |
+| 06 | Subnetting | [Open](06-Subnetting/README.md) | [Lab](06-Subnetting/Labs/README.md) |
+| 07 | Basic Switching | [Open](07-Basic-Switching/README.md) | [Lab](07-Basic-Switching/Labs/README.md) |
+| 08 | Basic Routing | [Open](08-Basic-Routing/README.md) | [Lab](08-Basic-Routing/Labs/README.md) |
+| 09 | Packet Tracer | [Open](09-Packet-Tracer/README.md) | [Lab](09-Packet-Tracer/Labs/README.md) |
 
-| Folder | Documentation to create |
-|---|---|
-| `01-Networking-Fundamentals/` | LAN/WAN, network types, client/server, bandwidth, latency, throughput |
-| `02-OSI-and-TCP-IP/` | Seven OSI layers, TCP/IP model, encapsulation, PDUs |
-| `03-Network-Devices/` | Routers, switches, access points, firewalls, NICs, cabling |
-| `04-Ethernet-Basics/` | MAC addresses, Ethernet frames, ARP, speed and duplex |
-| `05-IPv4-Addressing/` | IPv4 structure, private/public ranges, loopback, APIPA, gateways |
-| `06-Subnetting/` | Subnet masks, CIDR, network/broadcast addresses, usable hosts, practice |
-| `07-Basic-Switching/` | Console access, hostname, management IP, ports, saving configuration |
-| `08-Basic-Routing/` | Router setup, interface IPs, directly connected routes, connectivity |
-| `09-Packet-Tracer/` | Interface, cabling, simulation mode, first LAN project |
+## Completion goals
+By the end of Basic, you should be able to explain common network components, interpret IPv4 addressing, calculate common subnets, configure a simple switch and router, and test connectivity in a small LAN.
 
-## First practical projects
-1. Build a two-PC LAN through a switch.
-2. Assign static IPv4 addresses in the same subnet.
-3. Test connectivity and explain the result.
-4. Add a router and a second subnet.
-5. Document the topology and verification steps.
-
-Create each topic as its own folder and add a `README.md` plus supporting `docs/`, `configs/`, and `labs/` folders as needed.
+## Recommended workflow
+For each topic, read the lesson, complete the lab, save your topology or notes, and record the verification output. Use isolated simulator environments or equipment you are authorized to administer.
