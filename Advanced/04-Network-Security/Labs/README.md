@@ -1,14 +1,23 @@
-# Labs
+# Lab: Review a Segmented Network Security Policy
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Design trust zones and validate least-privilege traffic flows using simulated VLANs and ACLs.
 
-Each lab should include:
+## Scenario
+Create user, server, guest, and management zones. Define only the communication each role requires.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Tasks
+1. Draw the zones and assign documentation/example subnets.
+2. Build VLANs and gateways in a simulator.
+3. Create a traffic matrix listing source, destination, service, and business reason.
+4. Implement narrowly scoped ACL rules for the approved flows.
+5. Test both permitted and denied connections.
+6. Review management access and unused switch ports.
+7. Document logging and time-synchronization requirements.
+8. Remove credentials and sensitive details from saved configurations.
 
-Only practice in environments you own or have permission to use.
+## Verification
+Every tested flow matches the approved traffic matrix; management access is restricted to the designated lab source.
+
+## Deliverables
+Zone diagram, traffic matrix, sanitized configurations, test results, and security review checklist.

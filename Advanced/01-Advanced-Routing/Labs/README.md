@@ -1,14 +1,19 @@
-# Labs
+# Lab: Multi-Area Routing Design
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Design and simulate an OSPF topology with a backbone and at least one non-backbone area. Observe route propagation and summarization opportunities.
 
-Each lab should include:
+## Tasks
+1. Draw a topology with Area 0 and one additional area connected through an ABR.
+2. Allocate unique router IDs and non-overlapping subnets.
+3. Configure OSPF interfaces/areas in the simulator.
+4. Verify neighbor adjacencies and LSDB contents.
+5. Confirm routes are learned across areas.
+6. Identify a valid summarization boundary and document its reachability assumptions.
+7. Introduce a controlled link failure and observe route convergence.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Verification
+Use OSPF neighbor, database, interface, and route commands supported by the platform.
 
-Only practice in environments you own or have permission to use.
+## Deliverables
+Topology, area plan, addressing table, sanitized configurations, route outputs, and convergence observations.

@@ -1,14 +1,20 @@
-# Labs
+# Lab: Site-to-Site VPN Design Worksheet
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Plan a site-to-site VPN between two simulated sites and document the security and routing requirements.
 
-Each lab should include:
+## Tasks
+1. Draw two sites with non-overlapping LAN subnets and an untrusted transit network.
+2. Identify peer addresses and protected subnets using documentation-only example values.
+3. Choose a supported VPN type and describe the roles of IKE and ESP.
+4. Select modern algorithms based on current vendor recommendations; do not use obsolete settings.
+5. Document authentication method, traffic selectors, routing, NAT traversal, and firewall requirements.
+6. If the simulator supports IPsec, configure the tunnel using its current lab guidance.
+7. Verify peer status and protected-subnet reachability.
+8. Write a troubleshooting checklist for negotiation, selectors, routes, and policy.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Safety
+Use simulated or authorized endpoints only. Never place real pre-shared keys, private keys, certificates, or credentials in the repository.
 
-Only practice in environments you own or have permission to use.
+## Deliverables
+Topology, parameter worksheet with secrets omitted, sanitized configs if applicable, verification output, and troubleshooting notes.

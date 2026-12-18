@@ -1,14 +1,23 @@
-# Labs
+# Lab: First-Hop Gateway Failover
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Configure two simulated gateways to provide a virtual default gateway and test controlled failover.
 
-Each lab should include:
+## Requirements
+Packet Tracer or isolated Cisco-compatible devices that support HSRP or VRRP.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Tasks
+1. Build a LAN with two gateway devices and one client.
+2. Assign unique interface IPs and a shared virtual gateway address.
+3. Configure the selected first-hop redundancy protocol on both peers.
+4. Set and document priority/preemption behavior.
+5. Verify active/standby or master/backup state.
+6. Run a continuous lab ping, then disable the active peer's LAN interface in the simulator.
+7. Record packet impact and recovery behavior.
+8. Restore the interface and observe role recovery.
 
-Only practice in environments you own or have permission to use.
+## Verification
+Use platform-specific redundancy status commands and client connectivity tests.
+
+## Deliverables
+Topology, sanitized configs, state outputs, failover timeline, and analysis of shared failure domains.

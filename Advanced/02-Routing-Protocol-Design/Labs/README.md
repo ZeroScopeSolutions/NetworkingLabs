@@ -1,14 +1,18 @@
-# Labs
+# Lab: Compare Routing Protocol Designs
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Compare two routing design options using the same simulated network requirements.
 
-Each lab should include:
+## Tasks
+1. Create a small topology with multiple routers and redundant paths.
+2. Document requirements for reachability, convergence, policy, and interoperability.
+3. Develop a conceptual OSPF design and a conceptual BGP or other supported protocol design as appropriate to the simulator.
+4. Compare route selection, policy capabilities, operational complexity, and failure behavior.
+5. Define prefix filtering and summarization rules.
+6. Write a recommendation tied to the stated requirements.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Verification
+Your comparison includes explicit assumptions, expected routes, failure behavior, and reasons for selecting or rejecting each option.
 
-Only practice in environments you own or have permission to use.
+## Deliverables
+Topology, protocol comparison matrix, policy outline, and design recommendation. Do not configure external peers or announce real prefixes.
