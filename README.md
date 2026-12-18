@@ -15,7 +15,7 @@ Each topic folder contains:
 - `Labs/README.md` — hands-on exercise, requirements, tasks, verification, and deliverables.
 
 ## Packet Tracer practice files
-Store downloadable Cisco Packet Tracer practice projects in [Packet Tracer Files](Packet-Tracer-Files/README.md). Files are organized by Basic, Intermediate, and Advanced difficulty.
+Store downloadable Cisco Packet Tracer practice projects in the [Packet Tracer Files](Packet-Tracer-Files/README.md) folder.
 
 ## Reference library
 For command lookups and hardware planning, see the [Networking Reference Library](docs/README.md), including the [Cisco IOS troubleshooting command reference](docs/Cisco-IOS-Troubleshooting-Commands.md) and [Layer 2 / Layer 3 switch hardware guide](docs/Layer-2-and-Layer-3-Switch-Hardware-Guide.md).

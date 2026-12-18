@@ -1,41 +1,42 @@
 # Packet Tracer Practice Files
 
-A central library for Cisco Packet Tracer network simulation files used throughout the ZeroScope Solutions Networking Labs curriculum.
-
-## Browse by difficulty
-
-- [Basic](Basic/README.md) — fundamentals, addressing, subnetting, basic switching, and routing.
-- [Intermediate](Intermediate/README.md) — VLANs, trunks, inter-VLAN routing, OSPF, NAT, ACLs, and troubleshooting.
-- [Advanced](Advanced/README.md) — resilient designs, advanced routing, VPN concepts, IPv6, and enterprise topologies.
+A central collection of Cisco Packet Tracer network simulation projects for the ZeroScope Solutions Networking Labs curriculum.
 
 ## Uploading a Packet Tracer project
 
-1. Open the matching difficulty folder.
-2. Upload the Packet Tracer project file (`.pkt` or `.pka`).
-3. Use a descriptive filename, such as `Basic-01-Simple-LAN.pkt`.
-4. Add or update the folder README with the lab objective, required Packet Tracer version, device list, and completion tasks.
-5. Test the project before publishing it.
+1. Upload the Packet Tracer project file (`.pkt` or `.pka`) directly into this folder.
+2. Give the file a clear, descriptive name based on the network or skill being practiced.
+3. Add a short description of the lab objective, required Packet Tracer version, device list, and tasks to this README.
+4. Test the project before publishing it.
 
-## Recommended file naming
+## File naming
 
-Use this format:
+Use descriptive names such as:
 
-    Level-Number-Short-Topic.pkt
+    01-Simple-LAN.pkt
+    02-IPv4-Addressing.pkt
+    03-VLAN-and-Trunking.pkt
+    04-Inter-VLAN-Routing.pkt
+    05-OSPF-Routing.pkt
 
-Examples:
+Numbering is optional; keep names clear and unique.
 
-- `Basic-01-Simple-LAN.pkt`
-- `Intermediate-03-Inter-VLAN-Routing.pkt`
-- `Advanced-01-Redundant-Campus-Network.pkt`
+## Project index
+
+Add each uploaded project here with a short description:
+
+| File | Description | Requirements |
+|---|---|---|
+| *No projects uploaded yet* | Add a description when a project is added. | — |
 
 ## Project notes
 
-For each uploaded project, include:
+For each project, document:
 - **Objective:** What the learner will build or practice.
-- **Requirements:** Packet Tracer version and any prerequisites.
+- **Requirements:** Packet Tracer version and prerequisites.
 - **Topology:** Routers, switches, PCs, servers, and links used.
 - **Tasks:** What the learner must configure.
 - **Verification:** Expected pings, show commands, and other checks.
-- **Solution status:** State whether the file is a starter exercise or completed example.
+- **Solution status:** Identify whether it is a starter exercise or completed example.
 
-Only include original or appropriately licensed project files. Remove passwords and other sensitive information from configurations before publishing.
+Only include original or appropriately licensed project files. Remove passwords and sensitive information before publishing.
