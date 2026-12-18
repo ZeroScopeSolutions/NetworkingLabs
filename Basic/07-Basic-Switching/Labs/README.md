@@ -1,14 +1,31 @@
-# Labs
+# Lab 07: Initial Switch Configuration
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Apply a basic switch identity and management configuration, then verify interface and MAC learning behavior.
 
-Each lab should include:
+## Requirements
+Packet Tracer or an isolated Cisco-compatible switch lab, one switch, and one PC.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Tasks
+1. Connect a PC to the switch.
+2. Configure a hostname such as SW1.
+3. Configure a management SVI using 192.168.10.2/24.
+4. Configure the PC as 192.168.10.10/24.
+5. Verify interface and management status.
+6. Generate traffic and inspect the MAC address table.
+7. Save the lab configuration.
+8. Remove all secrets from any configuration file before adding it to the repository.
 
-Only practice in environments you own or have permission to use.
+## Suggested checks
+```text
+show ip interface brief
+show interfaces status
+show mac address-table
+show running-config
+```
+
+## Verification
+The switch has the expected hostname and management address, the connected port is operational, and the PC's MAC address is learned.
+
+## Deliverables
+Sanitized configuration, command outputs, and a short note explaining management SVI versus a switch access port.

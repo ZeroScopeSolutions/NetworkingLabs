@@ -1,14 +1,32 @@
-# Labs
+# Lab 08: Route Between Two LANs
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Connect two IPv4 subnets using one router and verify end-to-end connectivity.
 
-Each lab should include:
+## Topology and address plan
+- R1 G0/0: 192.168.10.1/24
+- R1 G0/1: 192.168.20.1/24
+- PC-A: 192.168.10.10/24, gateway 192.168.10.1
+- PC-B: 192.168.20.10/24, gateway 192.168.20.1
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Tasks
+1. Build the topology in Packet Tracer.
+2. Configure both router interfaces and enable them.
+3. Configure each PC address and default gateway.
+4. Verify router interface status and routing table.
+5. Ping each PC's local gateway.
+6. Ping from PC-A to PC-B and back.
+7. Temporarily disable one router interface in the simulator, observe the result, and restore it.
 
-Only practice in environments you own or have permission to use.
+## Suggested checks
+```text
+show ip interface brief
+show ip route
+ping 192.168.20.10
+```
+
+## Verification
+Both router interfaces are up/up, both connected routes appear, and the hosts can communicate through R1.
+
+## Deliverables
+Topology, configurations with secrets removed, routing table, ping results, and fault observation.
