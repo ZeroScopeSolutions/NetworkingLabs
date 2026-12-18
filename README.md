@@ -14,6 +14,9 @@ Each topic folder contains:
 - `README.md` — lesson, concepts, examples, verification, troubleshooting, and knowledge check.
 - `Labs/README.md` — hands-on exercise, requirements, tasks, verification, and deliverables.
 
+## Reference library
+For command lookups and hardware planning, see the [Networking Reference Library](docs/README.md), including the [Cisco IOS troubleshooting command reference](docs/Cisco-IOS-Troubleshooting-Commands.md) and [Layer 2 / Layer 3 switch hardware guide](docs/Layer-2-and-Layer-3-Switch-Hardware-Guide.md).
+
 ## How to use this repository
 1. Start with Basic and work through topics in numerical order.
 2. Complete the associated lab before moving to the next topic.
