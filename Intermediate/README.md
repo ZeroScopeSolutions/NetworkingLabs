@@ -1,28 +1,22 @@
 # Intermediate Networking
 
-Move beyond basic connectivity into segmented networks, routing, services, access control, and systematic troubleshooting.
+Move beyond basic connectivity into segmented networks, routing, network services, access control, and systematic troubleshooting.
 
-## Suggested topic folders
+## Learning path
+| Order | Topic | Lesson | Lab |
+|---:|---|---|---|
+| 01 | VLANs | [Open](01-VLANs/README.md) | [Lab](01-VLANs/Labs/README.md) |
+| 02 | Trunking | [Open](02-Trunking/README.md) | [Lab](02-Trunking/Labs/README.md) |
+| 03 | Inter-VLAN Routing | [Open](03-Inter-VLAN-Routing/README.md) | [Lab](03-Inter-VLAN-Routing/Labs/README.md) |
+| 04 | Routing | [Open](04-Routing/README.md) | [Lab](04-Routing/Labs/README.md) |
+| 05 | OSPF | [Open](05-OSPF/README.md) | [Lab](05-OSPF/Labs/README.md) |
+| 06 | DHCP and DNS | [Open](06-DHCP-and-DNS/README.md) | [Lab](06-DHCP-and-DNS/Labs/README.md) |
+| 07 | NAT and PAT | [Open](07-NAT-and-PAT/README.md) | [Lab](07-NAT-and-PAT/Labs/README.md) |
+| 08 | ACLs | [Open](08-ACLs/README.md) | [Lab](08-ACLs/Labs/README.md) |
+| 09 | Switching Resilience | [Open](09-Switching-Resilience/README.md) | [Lab](09-Switching-Resilience/Labs/README.md) |
+| 10 | Troubleshooting | [Open](10-Troubleshooting/README.md) | [Lab](10-Troubleshooting/Labs/README.md) |
 
-| Folder | Documentation to create |
-|---|---|
-| `01-VLANs/` | VLAN concepts, creation, access ports, voice VLANs, verification |
-| `02-Trunking/` | IEEE 802.1Q, native VLANs, allowed VLANs, trunk troubleshooting |
-| `03-Inter-VLAN-Routing/` | Router-on-a-stick, Layer 3 switch SVIs, gateway planning |
-| `04-Routing/` | Static, default, floating static routes, route selection |
-| `05-OSPF/` | OSPF neighbors, router IDs, single-area configuration, verification |
-| `06-DHCP-and-DNS/` | DHCP DORA, scopes, relay, DNS records and resolution |
-| `07-NAT-and-PAT/` | Static/dynamic NAT, PAT overload, translation verification |
-| `08-ACLs/` | Standard/extended ACLs, wildcard masks, rule order, placement |
-| `09-Switching-Resilience/` | LACP EtherChannel, STP, root bridge, edge protections |
-| `10-Troubleshooting/` | Layered troubleshooting, show commands, packet analysis |
+## Completion goals
+By the end of Intermediate, you should be able to segment a switched network, configure trunks and inter-VLAN routing, implement static and dynamic routing, provide basic network services, apply traffic filters, and troubleshoot common network faults.
 
-## Practical projects
-1. Create multiple VLANs and configure a trunk.
-2. Configure inter-VLAN routing.
-3. Deploy DHCP for multiple subnets.
-4. Configure OSPF between routers.
-5. Apply ACLs and verify permitted/denied traffic.
-6. Troubleshoot a deliberately misconfigured topology.
-
-Create topic folders with `README.md`, `docs/`, `configs/`, and `labs/` as the content grows.
+Complete the lesson and lab in order. Record configurations with secrets removed and include evidence for both permitted and denied traffic.
