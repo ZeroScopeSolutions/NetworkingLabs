@@ -1,6 +1,6 @@
 # Networking Reference Library
 
-Use these references alongside the Basic, Intermediate, and Advanced learning paths.
+Use these references alongside the Beginner, Intermediate, and Advanced learning paths.
 
 - [Cisco IOS Troubleshooting Commands](Cisco-IOS-Troubleshooting-Commands.md) — Layer 1/2/3 show commands, what they verify, and an ordered troubleshooting workflow.
 - [Cisco Remote Management: Telnet and SSH](Cisco-IOS-Remote-Access-Telnet-SSH.md) — protocol differences, security considerations, and Cisco IOS configuration examples.
