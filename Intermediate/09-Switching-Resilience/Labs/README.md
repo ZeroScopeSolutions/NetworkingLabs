@@ -1,14 +1,19 @@
-# Labs
+# Lab: STP and LACP Resilience
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Observe Spanning Tree Protocol loop prevention and configure a standards-based LACP EtherChannel in a simulator.
 
-Each lab should include:
+## Tasks
+1. Build a triangle of three switches with redundant links.
+2. Inspect the STP root bridge and port roles.
+3. Change bridge priority on a lab switch and observe root election.
+4. Configure two parallel compatible links between a switch pair as an LACP channel.
+5. Verify that the links form one logical port-channel.
+6. In the simulator, disable one member link and observe channel operation.
+7. Restore the link and verify the bundle.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Verification
+Use `show spanning-tree`, `show etherchannel summary`, and interface status commands.
 
-Only practice in environments you own or have permission to use.
+## Deliverables
+Topology, sanitized configs, STP outputs, EtherChannel summary, and failover observations.

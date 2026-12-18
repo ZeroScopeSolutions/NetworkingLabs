@@ -1,14 +1,23 @@
-# Labs
+# Lab: DHCP and DNS Services
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Configure a DHCP scope and verify DNS name resolution in a contained lab.
 
-Each lab should include:
+## Requirements
+Packet Tracer server device or an isolated DHCP/DNS server and client.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Tasks
+1. Create a LAN using 192.168.10.0/24.
+2. Reserve addresses for the gateway and server.
+3. Configure a DHCP pool with correct mask, gateway, DNS server, and lease range.
+4. Set a client to obtain its address automatically.
+5. Verify the lease and renew it.
+6. Create or use a lab DNS A record such as `web.lab.example`.
+7. Query the record from the client.
+8. If using a routed server subnet, configure and verify DHCP relay.
 
-Only practice in environments you own or have permission to use.
+## Verification
+Check client lease details, DHCP server scope, and DNS query results. Use `ipconfig /all`, `nslookup`, or `dig` where supported.
+
+## Deliverables
+Address plan, scope settings, DNS records, client output, and a brief explanation of DORA.
