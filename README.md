@@ -8,6 +8,10 @@ A hands-on networking learning resource covering networking fundamentals, Cisco 
 - [Intermediate Networking](Intermediate/README.md) — configure routed switch ports, static routes, and secure remote management with SSH.
 - [Advanced Networking](Advanced/README.md) — explore advanced routing, high availability, network security, VPNs, IPv6, automation, and enterprise design.
 
+## Packet Tracer Lab Files
+
+- [Packet Tracer Files](Packet-Tracer-Files/README.md) — download and explore future Cisco Packet Tracer labs (`.pkt` and `.pka` files).
+
 ## Reference Documentation
 
 - [Cisco Remote Management: Telnet and SSH](docs/Cisco-IOS-Remote-Access-Telnet-SSH.md)
