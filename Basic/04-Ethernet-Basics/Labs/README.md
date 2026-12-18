@@ -1,14 +1,22 @@
-# Labs
+# Lab 04: Observe Ethernet and ARP
 
-Store hands-on exercises and practical activities for this topic in this folder.
+## Objective
+Observe how a host discovers a local MAC address and how a switch learns source MAC addresses.
 
-Each lab should include:
+## Requirements
+Packet Tracer Simulation mode or Wireshark with two lab hosts and one switch.
 
-1. **Objective** — what you will learn.
-2. **Requirements** — software, equipment, and starting knowledge.
-3. **Topology** — network diagram or setup description, when applicable.
-4. **Tasks** — step-by-step activities.
-5. **Verification** — commands or checks to confirm the expected result.
-6. **Reflection** — troubleshooting notes and review questions.
+## Tasks
+1. Build a two-PC LAN using 192.168.10.0/24.
+2. Clear the hosts' ARP caches if the simulator or operating system allows it.
+3. Start a packet capture or Simulation mode.
+4. Ping the other host.
+5. Inspect the ARP request and reply.
+6. Inspect the Ethernet source and destination MAC addresses on the ICMP frames.
+7. On a managed Cisco-style switch, inspect `show mac address-table` after traffic has passed.
 
-Only practice in environments you own or have permission to use.
+## Verification
+The ARP request is visible before the first unicast exchange when no cache entry exists. The switch learns the source MAC addresses on the corresponding ports.
+
+## Deliverables
+Capture screenshot or event notes, ARP table output, MAC table output, and explanation of MAC learning.
