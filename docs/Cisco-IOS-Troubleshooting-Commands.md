@@ -13,7 +13,6 @@ Run these first and save the output before changing configuration:
     show running-config
     show startup-config
     show interfaces status
-    show interfaces counters errors
     show ip interface brief
     show vlan brief
     show interfaces trunk
@@ -51,9 +50,6 @@ Not every command applies to every device. An L2-only switch may not have an IP 
 | show interfaces status | Port status, VLAN, duplex, speed, port type |
 | show interfaces | Link state, line protocol, speed/duplex, counters, errors |
 | show interfaces [interface] | Details and counters for one interface |
-| show interfaces counters errors | CRC, input, output, and other interface errors |
-| show power inline | PoE state and power draw on PoE-capable switches |
-| show environment all | Fans, temperature, and power on supported hardware |
 
 Look for interface down/down, err-disabled, frequent flaps, CRC/input errors, output drops, speed/duplex mismatch, or PoE faults.
 
@@ -75,10 +71,6 @@ Next steps: Check cable, transceiver, patch panel, endpoint power, interface con
 | show spanning-tree blockedports | STP-blocked ports, where supported |
 | show etherchannel summary | Port-channel state and bundled member ports |
 | show lacp neighbor | LACP peer information, where supported |
-| show cdp neighbors | Cisco neighbor discovery |
-| show cdp neighbors detail | Neighbor platform, management address, and port |
-| show lldp neighbors | LLDP neighbor discovery |
-| show lldp neighbors detail | Detailed LLDP neighbor information |
 
 Look for a VLAN missing on one switch, access port in the wrong VLAN, trunk not operational, VLAN absent from allowed/active/forwarding lists, native VLAN mismatch, MAC learned on an unexpected port, STP blocking, or EtherChannel members not bundled.
 
@@ -143,7 +135,6 @@ Check peer state, advertised/received prefixes, policy, next-hop reachability, a
 | show ip access-lists | IPv4 ACLs and hit counts |
 | show port-security | Port-security status |
 | show port-security interface [interface] | Violation count, secure MAC state, port status |
-| show authentication sessions | 802.1X/MAB session state, where supported |
 | show ip dhcp snooping | DHCP snooping status and VLANs, where supported |
 | show ip dhcp snooping binding | DHCP snooping bindings |
 | show ip arp inspection | Dynamic ARP Inspection status, where supported |
@@ -172,7 +163,6 @@ Client-side checks:
 ### A. User reports no network access
 1. Check endpoint address, subnet mask/prefix, gateway, and DNS.
 2. Check switch port: show interfaces status.
-3. Check interface errors: show interfaces counters errors.
 4. Check access VLAN: show vlan brief and show interfaces [interface] switchport.
 5. Check MAC learning: show mac address-table.
 6. Test the local gateway.
@@ -192,7 +182,7 @@ Client-side checks:
 8. Verify return path and host default gateways.
 
 ### C. A trunk is not passing traffic
-1. Check physical link state and errors.
+1. Check physical link state with show interfaces status and show interfaces.
 2. Check operational switchport mode.
 3. Check both ends' trunk settings.
 4. Compare native VLAN and allowed VLAN list.
@@ -210,7 +200,7 @@ Client-side checks:
 7. Check route filters, redistribution, and next-hop reachability.
 
 ### E. Link is up but performance is poor
-1. Check interface errors, drops, speed, and duplex.
+1. Check interface status, speed, and duplex with show interfaces.
 2. Check channel member consistency and utilization.
 3. Check CPU and platform health.
 4. Check congestion, QoS policy, and oversubscribed uplinks.

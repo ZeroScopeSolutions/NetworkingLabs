@@ -27,7 +27,6 @@ Check:
 Use the [Cisco IOS troubleshooting command reference](../../docs/Cisco-IOS-Troubleshooting-Commands.md) for the expanded command library and explanations. Start with these common checks:
 
     show interfaces status
-    show interfaces counters errors
     show ip interface brief
     show vlan brief
     show interfaces trunk
