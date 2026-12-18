@@ -1,21 +1,35 @@
 # ZeroScope Solutions | Networking Labs
 
-A hands-on networking knowledge base organized into three learning paths.
+A structured, hands-on networking curriculum covering foundational, intermediate, and advanced networking concepts. Each topic includes a lesson and a dedicated lab guide.
 
 ## Learning paths
-- [Basic](Basic/README.md) — networking foundations, devices, Ethernet, IPv4, subnetting, and first LAN labs.
-- [Intermediate](Intermediate/README.md) — VLANs, trunking, inter-VLAN routing, routing protocols, network services, ACLs, and troubleshooting.
-- [Advanced](Advanced/README.md) — advanced routing, high availability, network security, VPNs, automation, and enterprise design.
+| Level | Focus | Topics |
+|---|---|---:|
+| [Basic](Basic/README.md) | Networking foundations, IPv4, subnetting, switching, routing, Packet Tracer | 9 |
+| [Intermediate](Intermediate/README.md) | VLANs, trunking, routing, OSPF, services, ACLs, troubleshooting | 10 |
+| [Advanced](Advanced/README.md) | Advanced routing, resilience, security, VPNs, IPv6, automation, design | 9 |
 
-## Documentation structure
-Each level is a self-contained area. Add topic folders beneath the appropriate level. A topic folder can contain:
-- `README.md` — overview and document index
-- `docs/` — explanations and study notes
-- `configs/` — sanitized configuration examples
-- `labs/` — step-by-step practical exercises
-- `topologies/` — diagrams and Packet Tracer project notes
+## Repository layout
+Each topic folder contains:
+- `README.md` — lesson, concepts, examples, verification, troubleshooting, and knowledge check.
+- `Labs/README.md` — hands-on exercise, requirements, tasks, verification, and deliverables.
 
-## Standards
-Write original explanations. Identify device/platform and software versions. Include prerequisites, configuration context, verification, and troubleshooting. Use only networks you own or are authorized to test. Never commit passwords, tokens, private keys, or sensitive production details.
+## How to use this repository
+1. Start with Basic and work through topics in numerical order.
+2. Complete the associated lab before moving to the next topic.
+3. Save your own Packet Tracer files, diagrams, and sanitized configurations alongside the lab notes.
+4. Record command output and explain what each verification step proves.
+5. Continue to Intermediate and Advanced when ready.
+
+## Documentation standards
+- Use original explanations and cite external references when adding material from other sources.
+- Identify device models, platform, and software versions when relevant.
+- Explain prerequisites, configuration context, verification, and troubleshooting.
+- Use documentation-only IP ranges in public examples.
+- Use only networks and systems you own or are authorized to practice on.
+- Never commit passwords, tokens, private keys, customer data, or sensitive production details.
+
+## Contribution workflow
+Keep topic names and numeric prefixes consistent. Prefer small, focused updates. Test commands in a simulator or isolated lab before documenting them as verified. Mark platform-specific syntax clearly.
 
 **ZeroScope Solutions** · *Stay Curious. Stay Sharp. Stay Secure.*
